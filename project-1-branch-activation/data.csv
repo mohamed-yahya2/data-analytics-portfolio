@@ -1,0 +1,49 @@
+branch,region,month,target_activations,actual_activations,staff_count,avg_wait_minutes,complaints
+Nasr City,Cairo,2026-07,300,285,10,11,7
+Nasr City,Cairo,2026-08,320,314,10,10,7
+Nasr City,Cairo,2026-09,330,330,10,9,6
+Nasr City,Cairo,2026-10,340,350,10,9,6
+Maadi,Cairo,2026-07,270,292,9,7,4
+Maadi,Cairo,2026-08,280,308,9,7,5
+Maadi,Cairo,2026-09,300,336,9,6,5
+Maadi,Cairo,2026-10,310,338,9,6,5
+Dokki,Cairo,2026-07,240,216,8,12,7
+Dokki,Cairo,2026-08,250,235,8,11,6
+Dokki,Cairo,2026-09,260,252,8,10,6
+Dokki,Cairo,2026-10,280,283,8,9,5
+Mansoura,Delta,2026-07,240,211,8,13,8
+Mansoura,Delta,2026-08,250,225,8,12,7
+Mansoura,Delta,2026-09,260,242,8,11,6
+Mansoura,Delta,2026-10,280,269,8,10,6
+Tanta,Delta,2026-07,210,176,7,15,9
+Tanta,Delta,2026-08,220,189,7,14,8
+Tanta,Delta,2026-09,230,207,7,13,8
+Tanta,Delta,2026-10,240,226,7,12,7
+Zagazig,Delta,2026-07,210,168,7,16,10
+Zagazig,Delta,2026-08,220,183,7,15,9
+Zagazig,Delta,2026-09,230,200,7,14,8
+Zagazig,Delta,2026-10,240,218,7,12,7
+Smouha,Alexandria,2026-07,240,233,8,9,4
+Smouha,Alexandria,2026-08,250,248,8,9,5
+Smouha,Alexandria,2026-09,260,263,8,8,4
+Smouha,Alexandria,2026-10,280,286,8,8,4
+Sidi Gaber,Alexandria,2026-07,210,193,7,11,6
+Sidi Gaber,Alexandria,2026-08,220,209,7,10,5
+Sidi Gaber,Alexandria,2026-09,230,221,7,10,5
+Sidi Gaber,Alexandria,2026-10,240,238,7,9,4
+Borg El Arab,Alexandria,2026-07,180,155,6,14,8
+Borg El Arab,Alexandria,2026-08,190,169,6,13,7
+Borg El Arab,Alexandria,2026-09,200,184,6,12,6
+Borg El Arab,Alexandria,2026-10,210,200,6,11,6
+Sohag,Upper Egypt,2026-07,180,130,6,21,14
+Sohag,Upper Egypt,2026-08,190,142,6,20,13
+Sohag,Upper Egypt,2026-09,200,156,6,19,12
+Sohag,Upper Egypt,2026-10,210,168,6,18,12
+Assiut,Upper Egypt,2026-07,210,174,7,17,11
+Assiut,Upper Egypt,2026-08,220,187,7,16,10
+Assiut,Upper Egypt,2026-09,230,202,7,15,9
+Assiut,Upper Egypt,2026-10,240,216,7,14,9
+Qena,Upper Egypt,2026-07,180,140,6,19,12
+Qena,Upper Egypt,2026-08,190,152,6,18,11
+Qena,Upper Egypt,2026-09,200,166,6,17,11
+Qena,Upper Egypt,2026-10,210,181,6,16,10
