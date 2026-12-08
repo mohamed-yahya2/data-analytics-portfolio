@@ -1,0 +1,61 @@
+customer_id,full_name,email,phone,signup_date,city,plan,monthly_fee,status,last_login
+C-1077,OMAR ABDELAZIZ,OMAR.ABDELAZIZ@OUTLOOK.COM,00201534224320,17/01/2025,luxor,basic,EGP 150,Active,2025-04-13
+C-1041,ahmed kamal,ahmed.kamal@gmail.com,+201050273691,2025-12-17,Minya,Premium,250.00,Active,2026-10-23
+C-1086,Sameh Adel,,,2025-01-19,Cairo,Premium,250,Active,
+C-1076,HASSAN HASSAN,HASSAN.HASSAN@OUTLOOK.COM,00201514471248,24/11/2023,qena,business,EGP 450,Active,2024-06-25
+C-1009,Yasmin Fathy,yasmin.fathy@gmail.com,00201010767547,2023-08-30,Aswan,BUSINESS,450.00,Active ,"February 12, 2024"
+C-1016,Youssef Nassar,youssef.nassar@outlook.com,+201519409516,2024-03-05,luxor,Basic,150,Cancelled,2024-12-15
+C-1010,Tarek Rashad,tarek.rashad@yahoo.com,+201112002114,"October 8, 2023",Suez,Basic,150,Active,2024-04-08
+C-1007,Hoda Kamal,HODA.KAMAL@HOTMAIL.COM,+201208298413,2023-07-17,Mansoura,Basic,150,Suspended,2023-11-26
+C-1018,Karim Farouk,karim.farouk@yahoo.com,1121-878-650,18/04/2024,Alexandria,Business,450,Active,2025-03-03
+C-1013,Dina Elmasry,dina.elmasry@gmail.com,+201015705815,2023-12-13,Giza,Basic,-150,actve,2024-08-03
+C-1020,Adel  Sultan,adel.sultan@outlook.com,+201524347784,2024-06-18,cairo,Premium,250,Suspended,2025-06-06
+C-1025,Nour Farouk,nour.farouk@gmail.com,+201030520619,2024-10-23,Giza,Basic,150.00,Active ,2024-11-30
+C-1016,Youssef Nassar,youssef.nassar@outlook.com,+201519409516,2024-03-05,luxor,Basic,150,Cancelled,2024-12-15
+C-1012,Hassan Hassan,hassan.hassan@outlook.com,201514471248,2023-11-21,Qena ,Business,450,Active,2024-06-25
+C-1045,Nour Gaber,nour.gaber@gmail.com,00201055211959,2026-04-01,Aswan,Business,-450,Active,
+C-1036,Youssef Fathy,youssef.fathy@outlook.com,201544100856,2025-08-12,qena,Business,450,Active,2026-03-25
+C-1027,Hoda Sultan,hoda.sultan@hotmail.com ,1232 989 753,2024-12-23,Sohag,Business,450,Cancelled,05/03/2025
+C-1001,Ahmed Abdelaziz,ahmed.abdelaziz@gmail.com,+201000891011,2023-02-01,Giza,Basic,EGP 150,ACTIVE,2023-03-03
+C-1006,Khaled Barakat,khaled.barakat@yahoo.com,1107-063-846,2023/06/25,Alexandria,Business,450,Active,0000-00-00
+C-1002,MONA SHABAN,mona.shaban@yahoo.com,+201102125578,12/03/2023,Tanta,Premium,250,Active,2023-04-28
+C-1032,Hassan  Fahmy,hassan.fahmy@outlook.com,+201539162588,2025-04-29,cairo,Premium,250,Active,2025-10-03
+C-1022,Mona Ibrahim,mona.ibrahim@yahoo.com,+201126816918,2024/08/01,Suez,Basic,150,Active,N/A
+C-1019,Eman Zaki,Eman.zaki@hotmail.com,+201223113217,2024-05-27,Mansoura,bas,150,Active,2025-04-28
+C-1038,KARIM GABER,karim.gaber@yahoo.com,+201146569990,2025/09/25,Tanta,Premium,250,Cancelled,2026-06-11
+C-1048,Omar Helal,omar.helal@outlook.com,201558915660,2026-06-23,qena,Business,450,Active,2026-11-20
+C-1028,Omar Abdelaziz,omar.abdelaziz@outlook.com,+201534224320,2025-01-14,Luxor ,Basic,150,Active,2025-04-13
+C-1030,Tarek Amin,tarek.amin@yahoo.com,1136-693-454,27-02-2025,Alexandria,Business,450,Active,2025-06-30
+C-1032,Hassan  Fahmy,hassan.fahmy@outlook.com,+201539162588,2025-04-29,cairo,Premium,250,Active,2025-10-03
+C-1085,Mona Farid,,,2024-11-02,Sohag,Basic,150,Active,
+C-1023,Sara Nassar ,SARA.NASSAR@HOTMAIL.COM,+201228051485,2024-09-09,Assiut,Premium,250,Active,2025-10-18
+C-1024,Mahmoud Ragab,mahmoud.ragab@outlook.com,201529286052,2024-10-01,QENA,business,450,Active,2025-11-26
+C-1031,Aya Sabry, aya.sabry@hotmail.com,+201237928021,2025-04-07,Mansoura,Basic,150,Active,2025-08-25
+C-1014,MOSTAFA HELAL,mostafa.helal@yahoo.com,+201116940382,21-01-2024,Tanta,Premium ,250,Active,2024-09-28
+C-1004,Mahmoud Sabry,mahmoud.sabry@outlook.com,+201504594712,2023-04-25,luxor,basic,150,Active,2023-07-15
+C-1005,nour fahmy,nour.fahmy@gmail.com,+201005829279,2023-05-17,Minya,Premium,,cancelled,2023-08-23
+C-1078,EMAN HASSAN,EMAN.HASSAN@HOTMAIL.COM,00201247804557,20/10/2025,sohag,business,EGP 450,Active,2026-07-20
+C-1026,KHALED ZAKI,khaled.zaki@yahoo.com,+201131755186,"November 14, 2024",Tanta,Premium,250,Active,2025-01-08
+C-1049,Yasmin Ibrahim,yasmin.ibrahim@gmail.com,+201060150227,2026-07-15,Giza,BASIC,EGP 150,Cancelled,2026-08-30
+C-1037,Salma Rashad,salma.rashad@gmail.com,+201045335423,2025-09-03,Giza,Basic,,active,2026-05-03
+C-1017,salma ragab,salma.ragab@gmail.com,+201020644083,2024-03-27,Minya,Premium,EGP 250,ACTIVE,2025-01-23
+C-1075,MAHMOUD SABRY,MAHMOUD.SABRY@OUTLOOK.COM,00201504594712,28/04/2023,luxor,basic,EGP 150,Active,2023-07-15
+C-1043,Sara Fathy,sara.fathy@hotmail.com ,+201252742825,2026-01-30,Mansoura,Basic,150,Active,2026-11-20
+C-1042,Mona Sayed,mona.sayed@yahoo.com,1151-508-258,"January 8, 2026",Alexandria,Business,450,Active,2026-11-20
+C-1047,Hoda Elmasry , hoda.elmasry@hotmail.com,+201257681093,2026-05-15,Assiut,Premium,250,Active,2026-11-20
+C-1046,Khaled Hassan,khaled.hassan@yahoo.com,+201156446526,23-04-2026,Suez,Basic,150,Suspended,2026-11-20
+C-1034,Mostafa Kamal,mostafa.kamal@yahoo.com,+201141631722,12/06/2025,Suez,Basic ,150,Active,13/05/2025
+C-1039,Eman Hassan,EMAN.HASSAN@HOTMAIL.COM,1247 804 557,2025-10-17,Sohag,bus,450,Active,2026-07-20
+C-1015,Rania Ibrahim, rania.ibrahim@hotmail.com,1218 174 949,2024-02-12,Sohag,Business,450,Active,06/11/2024
+C-1029,yasmin shaban,yasmin.shaban@gmail.com,+201035458887,2025-02-05,Minya,PREMIUM,-250,actve,2025-05-22
+C-1040,Adel Elmasry,adel.elmasry@outlook.com,+201549039124,2025-11-25,LUXOR,Basic,150,Active,2026-09-14
+C-1008,Omar  Sayed,omar.sayed@outlook.com,+201509532980,2023-08-08,CAIRO,Premium,250,Active,2024-01-04
+C-1021,Ahmed Helal,ahmed.helal@gmail.com,00201025582351,2024-07-10,Aswan,Business,,active,"July 15, 2025"
+C-1024,Mahmoud Ragab,mahmoud.ragab@outlook.com,201529286052,2024-10-01,QENA,business,450,Active,2025-11-26
+C-1043,Sara Fathy,sara.fathy@hotmail.com ,+201252742825,2026-01-30,Mansoura,Basic,150,Active,2026-11-20
+C-1008,Omar  Sayed,omar.sayed@outlook.com,+201509532980,2023-08-08,CAIRO,Premium,250,Active,2024-01-04
+C-1035,Rania Sayed ,Rania.sayed@hotmail.com,+201242866289,2025-07-04,Assiut,Premium,250,Active,2026-01-28
+C-1003,Sara Amin,Sara.amin@hotmail.com,1203 360 145,2023-04-03,Sohag,Business,450,Active,06/06/2023
+C-1044,Mahmoud  Rashad,mahmoud.rashad@outlook.com,+201553977392,2026-03-10,Cairo ,premium,250,Active,2026-11-20
+C-1011,Aya Gaber ,aya.gaber@hotmail.com ,+201213236681,2023-10-30,Assiut,Premium,250,Active,2024-05-17
+C-1033,Dina Barakat,dina.barakat@gmail.com,00201040397155,2025-05-21,Aswan,Business,EGP 450,SUSPENDED,2025-11-11
