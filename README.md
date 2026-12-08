@@ -8,14 +8,38 @@ Branch operations and digital transformation professional with 6 years in digita
 
 ## Skills
 
-- Excel: data cleaning, pivot tables, formulas, reporting
+- Excel: data cleaning, pivot tables, formulas, charts, reporting
 - SQL: filtering, joins, aggregation, analysis queries
 - Tableau: dashboards and charts
 - Turning operational data into decisions managers can act on
 
 ## Projects
 
-Each project lives in its own folder with its own README: the question it answers, the data, the steps and the result.
+Three projects on synthetic data, each in its own folder with its own README: the question, the data, the steps, the result and the limits.
+
+### 1. [Branch activation performance](project-1-branch-activation/)
+
+Which branches miss their monthly activation target, and does the time a customer waits at the counter move with the result?
+
+Excel workbook with the data, four summary sheets built on formulas, two charts and a scatter, plus a correlation check. The same numbers are also in three PNG charts.
+
+Files: `branch_activation.xlsx`, `data.csv`, three `chart-*.png`.
+
+### 2. [Customer complaints in SQL](project-2-complaints-sql/)
+
+Which complaints come up most, which take longest to fix, and which branches need help first?
+
+Five SQL queries over 48 tickets: grouping, filtering, and a join to a small branch table to get complaints by region. The folder has the queries in a `.sql` file and a working SQLite `.db`.
+
+Files: `complaints.sql`, `complaints.db`, `complaints.csv`.
+
+### 3. [Cleaning a messy customer export](project-3-data-cleaning/)
+
+A 60-row CRM export with duplicate customers, five date formats, text fees and nine spellings of three statuses. What it would have done to a report, and the 12 rules that fix it.
+
+Python script that cleans the file and prints what it changed, with the raw and clean files side by side.
+
+Files: `clean_customers.py`, `raw_customers.csv`, `clean_customers.csv`.
 
 ## Contact
 
