@@ -16,9 +16,19 @@ Synthetic data. Every name, email and phone number here was generated for this p
 - 9 different spellings for 3 statuses (`Active`, `ACTIVE`, `active `, `actve`, `cancelled`, `SUSPENDED`).
 - 3 last-login values that cannot be real: `0000-00-00`, `N/A`, and one dated a month before the customer signed up.
 
+## Files in this folder
+
+| File | What it is |
+| --- | --- |
+| `raw_customers.csv` | 60 rows, exactly as exported. |
+| `clean_customers.csv` | 49 rows, one per customer, ready for analysis. |
+| `clean_customers.py` | The cleaning script: reads the raw file, applies the 12 rules below, writes the clean file and prints the report. |
+
+To run the script, put it next to the two CSV files and run `python3 clean_customers.py`. It uses only the Python standard library, so there is nothing to install.
+
 ## Cleaning rules
 
-The count is how many rows each rule affected, out of the 58 rows that had an email or a phone.
+The count is how many rows each rule affected, out of the 58 rows that had an email or a phone. The script prints these same numbers when it runs.
 
 | # | Rule | Rows affected |
 | --- | --- | --- |
@@ -54,28 +64,30 @@ Dates with the year last are read day/month/year, so `17/05/2024` is 17 May 2024
 | Blank cells filled | 3 |
 | Cells with a wrong value or wrong format fixed | 143 |
 
-One row can need several fixes, so the last two lines add up to 146, not to 49.
+One row can need several fixes, so the last two lines add up to 146 changes, not to 49 rows. The 146 is what the script prints as the total; 3 of those changes filled a blank, and the other 143 replaced a wrong value or a wrong format.
 
 ## What the mess would have done to a report
 
 1. **The customer count would be 22% too high.** A row count says 60 customers. The file holds 49. Anyone reporting "we have 60 customers" would overstate the base by 11 rows.
-2. **4 active customers would disappear.** Filtering `status = "Active"` on the file returns 36 rows. The real number of active customers is 40. The missing rows say `ACTIVE`, `active ` or `actve`, so a filter, a pivot table or a COUNTIF skips them without an error.
-3. **Monthly revenue would come out 2,300 EGP too low.** Adding the fee column as exported gives 11,450 EGP. The real total is 13,750 EGP. The 4 cells that read `EGP 250` are text and add nothing, the 3 blanks add nothing, and the 3 minus signs subtract instead of add.
+2. **The active customer count would come out wrong in both directions.** Filtering `status = "Active"` on the file returns 42 rows, and 42 is not the answer either way: 4 of those rows are copies of another row, so a de-duplicated count would say 38, and 8 customers who are active are spelled `ACTIVE`, `active`, `actve` or `Active ` so the filter skips them. The real number is 40. A filter, a pivot table or a COUNTIF gives a number that looks finished and is wrong.
+3. **Monthly revenue would come out 3,550 EGP too low.** Adding the fee column in the exported file for the 49 customers gives 10,200 EGP. The real total is 13,750 EGP. Three things go wrong at once: 4 cells read `EGP 150`, `EGP 250` or `EGP 450` and are text, so they add nothing (1,000 EGP); 3 cells are blank (850 EGP); and 3 cells start with a minus sign, so they subtract instead of add (1,700 EGP).
 
 ## How it was cleaned
 
-1. Loaded `raw_customers.csv` into Python.
-2. Dropped the 2 rows with no email and no phone.
-3. Trimmed spaces and fixed name capitalisation.
-4. Lowercased emails and removed spaces.
-5. Rewrote every phone as `+20` plus 10 digits.
-6. Read every date and wrote it back as `YYYY-MM-DD`.
-7. Replaced each city, plan and status with its fixed value.
-8. Turned the fee into a number, removed minus signs, and filled blanks from the plan price.
-9. Emptied last-login dates that cannot be real.
-10. Removed exact duplicate rows.
-11. Removed the same customer saved twice, keeping the earliest sign-up.
-12. Sorted by customer ID and wrote `clean_customers.csv`.
+The script follows the 12 rules in order:
+
+1. Read `raw_customers.csv`.
+2. Drop the rows with no email and no phone.
+3. Trim spaces and fix name capitalisation.
+4. Lowercase emails and remove spaces.
+5. Rewrite every phone as `+20` plus 10 digits.
+6. Read every date and write it back as `YYYY-MM-DD`.
+7. Replace each city, plan and status with its fixed value.
+8. Turn the fee into a number, remove minus signs, and fill blanks from the plan price.
+9. Empty last-login dates that cannot be real.
+10. Remove exact duplicate rows.
+11. Remove the same customer saved twice, keeping the earliest sign-up.
+12. Sort by customer ID and write `clean_customers.csv`.
 
 ## Check
 
@@ -83,8 +95,4 @@ One row can need several fixes, so the last two lines add up to 146, not to 49.
 - Every phone starts with `+20` and has 10 digits after it.
 - Every date is `YYYY-MM-DD`.
 - Every fee is a whole number.
-
-## Files
-
-- `raw_customers.csv` - 60 rows, exactly as exported.
-- `clean_customers.csv` - 49 rows, ready for analysis.
+- Running the script again on `raw_customers.csv` writes the same `clean_customers.csv`, byte for byte.
